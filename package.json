@@ -18,21 +18,21 @@
     "check": "pnpm format:check && pnpm lint && pnpm typecheck"
   },
   "dependencies": {
-    "@fontsource-variable/inter": "^5.3.0",
-    "@lucide/vue": "^1.27.0",
-    "vue": "^3.5.39"
+    "@fontsource-variable/inter": "^5.3.1",
+    "@lucide/vue": "^1.90.0",
+    "vue": "^3.5.47"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/node": "^24.13.2",
-    "@vitejs/plugin-vue": "^6.0.7",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "@vitejs/plugin-vue": "^6.1.1",
     "@vue/tsconfig": "^0.9.1",
     "oxfmt": "^0.61.0",
     "oxlint": "^1.76.0",
-    "playwright": "^1.60.0",
-    "tailwindcss": "^4.3.3",
-    "typescript": "~6.0.2",
-    "vite": "^8.1.1",
-    "vue-tsc": "^3.3.5"
+    "playwright": "^1.66.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.2",
+    "vue-tsc": "^3.4.1"
   }
 }
